@@ -1,1 +1,1 @@
-Welcome to the mikack-mobile wiki!
+欢迎来到 **Mikack** 的 Wiki！这里有一些关于项目背后的资料。

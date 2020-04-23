@@ -10,7 +10,7 @@ Tachiyomi 是用 Kotlin 和 Java 实现的常规 Android 应用，它的设计�
 
 这是非常聪明的做法，在减小应用体积和独立修复来源问题上都有优势。
 
-而 Mikack 是用 Rust 语言实现的核心 Native 模块 + Flutter 框架构建的非常规 Android 应用。实际上它不仅仅是 Android，它是跨平台的。
+而 Mikack 是用 Rust 语言实现的核心原生模块 + Flutter 框架构建的非常规 Android 应用。实际上它不仅仅是 Android，它是跨平台的。
 
 用 Rust 实现的核心可以在几乎任何平台上运行，和几乎任何技术集成，就像本项目一样。这也是本项目诞生的原因：一个原本跨平台的东西支持了一个新的平台，仅此而已。
 
